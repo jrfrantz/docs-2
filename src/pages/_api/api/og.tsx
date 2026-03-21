@@ -65,9 +65,9 @@ export default async function handler(request: Request) {
             <div
               style={{
                 display: 'flex',
-                alignItems: 'center',
+                alignItems: 'stretch',
                 borderRadius: 7,
-                border: '1px solid rgba(0,0,0,0.2)',
+                boxShadow: '0 0 0 1px rgba(0,0,0,0.2)',
                 backgroundColor: '#F3F3F3',
                 height: 40,
               }}
@@ -78,14 +78,12 @@ export default async function handler(request: Request) {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  padding: '0 16px',
-                  height: 40,
+                  padding: '2px 16px 0',
                   fontFamily: 'Pilat',
                   fontSize: 22,
                   fontWeight: 500,
                   letterSpacing: '0.03em',
                   color: '#3D3D3D',
-                  lineHeight: 1,
                 }}
               >
                 {leftLabel}
@@ -96,8 +94,7 @@ export default async function handler(request: Request) {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  padding: '0 18px',
-                  height: 40,
+                  padding: '2px 18px 0',
                   backgroundColor: '#E7E7E7',
                   borderRadius: 6,
                   fontFamily: 'Pilat',
@@ -105,7 +102,6 @@ export default async function handler(request: Request) {
                   fontWeight: 500,
                   letterSpacing: '0.03em',
                   color: '#3D3D3D',
-                  lineHeight: 1,
                 }}
               >
                 {rightLabel}
