@@ -1,10 +1,9 @@
 import { ImageResponse } from '@takumi-rs/image-response/wasm'
+import wasm from '@takumi-rs/wasm/takumi_wasm_bg.wasm?url'
 // @ts-expect-error -- vite arraybuffer import
 import hbSetFont from './fonts/HBSet-Light.otf?arraybuffer'
 // @ts-expect-error -- vite arraybuffer import
 import pilatFont from './fonts/Pilat-Demi.otf?arraybuffer'
-// @ts-ignore -- vite wasm url import
-import wasm from '@takumi-rs/wasm/takumi_wasm_bg.wasm?url'
 
 function getTitleFontSize(title: string): number {
   if (title.length > 34) return 90
@@ -44,6 +43,7 @@ export default async function handler(request: Request) {
         }}
       >
         {/* Background pattern */}
+        {/** biome-ignore lint/a11y/useAltText: og image */}
         <img
           src={bgUrl}
           width={1200}
