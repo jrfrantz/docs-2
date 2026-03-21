@@ -3,7 +3,7 @@ import wasm from '@takumi-rs/wasm/takumi_wasm_bg.wasm?url'
 // @ts-expect-error -- vite arraybuffer import
 import hbSetFont from './fonts/HBSet-Light.otf?arraybuffer'
 // @ts-expect-error -- vite arraybuffer import
-import pilatFont from './fonts/Pilat-Demi.otf?arraybuffer'
+import pilatFont from './fonts/Pilat-Book.otf?arraybuffer'
 
 function getTitleFontSize(title: string): number {
   if (title.length > 34) return 90
@@ -69,7 +69,7 @@ export default async function handler(request: Request) {
                 borderRadius: 7,
                 border: '1px solid rgba(0,0,0,0.2)',
                 backgroundColor: '#F3F3F3',
-                height: 38,
+                height: 40,
               }}
             >
               {/* Left label (plain bg) */}
@@ -77,13 +77,15 @@ export default async function handler(request: Request) {
                 style={{
                   display: 'flex',
                   alignItems: 'center',
-                  padding: '0 14px',
-                  height: '100%',
+                  justifyContent: 'center',
+                  padding: '0 16px',
+                  height: 40,
                   fontFamily: 'Pilat',
-                  fontSize: 14,
-                  fontWeight: 600,
+                  fontSize: 22,
+                  fontWeight: 500,
                   letterSpacing: '0.03em',
                   color: '#3D3D3D',
+                  lineHeight: 1,
                 }}
               >
                 {leftLabel}
@@ -93,15 +95,17 @@ export default async function handler(request: Request) {
                 style={{
                   display: 'flex',
                   alignItems: 'center',
-                  padding: '0 16px',
-                  height: '100%',
+                  justifyContent: 'center',
+                  padding: '0 18px',
+                  height: 40,
                   backgroundColor: '#E7E7E7',
                   borderRadius: 6,
                   fontFamily: 'Pilat',
-                  fontSize: 14,
-                  fontWeight: 600,
+                  fontSize: 22,
+                  fontWeight: 500,
                   letterSpacing: '0.03em',
                   color: '#3D3D3D',
+                  lineHeight: 1,
                 }}
               >
                 {rightLabel}
@@ -151,7 +155,7 @@ export default async function handler(request: Request) {
         height: 657,
         fonts: [
           { name: 'HBSet', data: hbSetFont, weight: 300, style: 'normal' as const },
-          { name: 'Pilat', data: pilatFont, weight: 600, style: 'normal' as const },
+          { name: 'Pilat', data: pilatFont, weight: 500, style: 'normal' as const },
         ],
       },
     )
