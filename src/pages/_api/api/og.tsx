@@ -3,7 +3,7 @@ import { ImageResponse } from '@takumi-rs/image-response/wasm'
 import hbSetFont from './fonts/HBSet-Light.otf?arraybuffer'
 // @ts-expect-error -- vite arraybuffer import
 import pilatFont from './fonts/Pilat-Demi.otf?arraybuffer'
-// @ts-expect-error -- vite wasm url import
+// @ts-ignore -- vite wasm url import
 import wasm from '@takumi-rs/wasm/takumi_wasm_bg.wasm?url'
 
 function getTitleFontSize(title: string): number {
